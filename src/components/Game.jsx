@@ -92,7 +92,7 @@ export default function Game() {
     <div className="game">
       <h1 className="game-title">
         <span className="bomb-icon">💣</span>
-        Buscaminas
+        HOLA JOSUE
       </h1>
 
       <div className="difficulty-bar">
