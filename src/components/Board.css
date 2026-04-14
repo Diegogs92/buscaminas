@@ -1,0 +1,13 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), 32px);
+  gap: 2px;
+  margin-top: 12px;
+  user-select: none;
+}
+
+@media (max-width: 600px) {
+  .board {
+    grid-template-columns: repeat(var(--cols), 26px);
+  }
+}

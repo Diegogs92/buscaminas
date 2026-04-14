@@ -1,0 +1,67 @@
+.game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.game-title {
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-shadow: 0 0 20px rgba(82, 196, 255, 0.6);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.bomb-icon {
+  font-size: 2.2rem;
+  filter: drop-shadow(0 0 8px rgba(255, 100, 100, 0.8));
+}
+
+.difficulty-bar {
+  display: flex;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 30px;
+  padding: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.diff-btn {
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.6);
+  padding: 8px 20px;
+  border-radius: 24px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  letter-spacing: 0.5px;
+}
+
+.diff-btn:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.diff-btn.active {
+  background: linear-gradient(135deg, #52c4ff, #4f8fff);
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(82, 196, 255, 0.4);
+}
+
+.game-container {
+  background: linear-gradient(145deg, #2a2a4a, #1e1e38);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  overflow: auto;
+  max-width: 95vw;
+}
